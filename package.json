@@ -1,0 +1,16 @@
+{
+  "name": "cypressdemo",
+  "version": "1.0.0",
+  "description": "This is a demo project for cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Logesh T",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cypress": "^15.16.0"
+  }
+}
