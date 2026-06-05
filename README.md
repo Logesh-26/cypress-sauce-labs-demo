@@ -291,4 +291,4 @@ Cypress-Demo-Project/
 # Author
 
 Logesh
-MSc Computer Science Student | Full Stack & Automation Testing Learner
+MSc Computer Science Graduate | Full Stack & Automation Testing Learner
